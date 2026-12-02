@@ -1,282 +1,79 @@
 <!doctype html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Владислав Трубников — Fullstack Developer</title>
-    <meta name="description" content="Портфолио Fullstack Developer & Software Engineer. Решаю задачи бизнеса через End-to-End разработку." />
-    <!-- Fonts: Inter (Body) & JetBrains Mono (Code/Accents) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5ef">
+    <title>Владислав Трубников | Go-разработчик</title>
+    <meta name="description" content="Четыре года в коде. Пишу серверы на Go. Избранные проекты, опыт в LookMy и контакты Владислава Трубникова.">
+    <link rel="icon" href="/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./src/styles/portfolio.css">
   </head>
-  <body class="page-body">
-    <!-- Grain texture overlay -->
-    <div class="grain-overlay"></div>
-
+  <body>
+    <a class="skip" href="#content">К содержанию</a>
     <div id="app-content">
-      <!-- HEADER -->
-      <header class="header">
-        <div class="nav__container">
-          <a href="#" class="nav__logo mono"><span class="nav__logo-accent">~/</span>v.trubnikov<span class="cursor-blink">_</span></a>
-          <nav class="nav">
-            <ul class="nav__list">
-              <li class="nav__item"><a href="#experience" class="nav__link">Опыт</a></li>
-              <li class="nav__item"><a href="#stack" class="nav__link">Стек</a></li>
-              <li class="nav__item"><a href="#projects" class="nav__link">Проекты</a></li>
-              <li class="nav__item"><a href="#approach" class="nav__link">Подход</a></li>
-              <li class="nav__item"><a href="#contact" class="nav__link">Контакты</a></li>
-            </ul>
-          </nav>
-        </div>
+      <header class="mast wrap">
+        <a class="brand" href="#hero" aria-label="D4cLoves, в начало"><i aria-hidden="true">вт</i>D4cLoves</a>
+        <nav aria-label="Навигация"><a href="#projects">Проекты</a><a href="#experience">Обо мне</a><a href="#stack">Стек</a><a href="#contact">Контакты</a></nav>
       </header>
-
-      <main class="main">
-        <!-- HERO -->
-        <section id="hero" class="hero section">
-          <div class="container hero__container">
-            <div class="hero__content">
-              <div class="hero__badge mono">&gt; SYSTEM.INIT()</div>
-              <h1 class="hero__title">Владислав Трубников</h1>
-              <h2 class="hero__subtitle mono">Fullstack Software Engineer</h2>
-              <p class="hero__about">
-                Архитектура, бизнес-логика и интерфейсы. <br>
-                Проектирую и реализую <b>End-to-End</b> решения, беря на себя полную ответственность за результат: от базы данных до клиентского рендеринга.
-              </p>
-              <div class="hero__actions">
-                <a href="#projects" class="btn btn--primary">Смотреть проекты</a>
-                <a href="#contact" class="btn btn--outline">Связаться</a>
-              </div>
-            </div>
-            <div class="hero__visual">
-              <div class="hero__photo-wrapper">
-                <div class="hero__photo-decoration hero__photo-decoration--tl"></div>
-                <div class="hero__photo-decoration hero__photo-decoration--br"></div>
-                <img src="/src/assets/photo_2026-05-11_15-49-07.jpg" alt="Владислав Трубников" class="hero__photo" />
-              </div>
-            </div>
+      <main id="content">
+        <section class="hero wrap" id="hero" aria-labelledby="name-title">
+          <div class="intro">
+            <h1 id="name-title">Владислав<br>Трубников</h1>
+            <p><span class="role">Go-разработчик</span>
+            <span class="lead">Четыре года в коде. Пишу серверы для вещей, которыми сам хочу пользоваться.</span></p>
+            <div class="actions"><a class="button" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a><a class="text-link" href="https://t.me/D4cLoves">Написать в Telegram</a></div>
           </div>
-          <div class="hero__scroll-indicator">
-            <div class="hero__scroll-line"></div>
+          <div class="portrait">
+            <div class="photo-mount"><figure class="photo-print">
+              <img class="portrait-img" src="/src/assets/portrait.webp" alt="Владислав Трубников" width="640" height="800" fetchpriority="high">
+              <figcaption class="photo-caption"><span>@D4cLoves</span></figcaption>
+            </figure></div>
           </div>
         </section>
 
-        <!-- EXPERIENCE (COMMERCIAL) -->
-        <section id="experience" class="experience section">
-          <div class="container">
-            <header class="section__header">
-              <span class="section__number mono">01</span>
-              <h2 class="section__title">Коммерческий опыт</h2>
-            </header>
-
-            <div class="experience__entry">
-              <div class="experience__meta">
-                <h3 class="experience__company">LookMy</h3>
-                <div class="experience__role mono">Fullstack-разработчик</div>
-                <div class="experience__period">Октябрь 2024 — Сентябрь 2025 (1 год)</div>
-                <div class="experience__tags">
-                  <span class="tag tag--accent">C#</span>
-                  <span class="tag tag--accent">ASP.NET Core</span>
-                  <span class="tag tag--accent">React</span>
-                  <span class="tag tag--accent">TypeScript</span>
-                  <span class="tag tag--accent">PostgreSQL</span>
-                  <span class="tag tag--accent">Docker</span>
-                </div>
-              </div>
-              <div class="experience__details">
-                <p class="experience__summary">
-                  Развитие и оптимизация fullstack-части крупного SaaS-конструктора сайтов в продуктовой команде. Закрытие задач уровня End-to-End.
-                </p>
-                <ul class="experience__achievements">
-                  <li>Проектирование и интеграция модуля <b>полнотекстового поиска</b> по заголовкам и содержимому пользовательских страниц на стороне бэкенда с использованием возможностей PostgreSQL.</li>
-                  <li>Глубокий рефакторинг, редизайн и унификация устаревших UI-компонентов конструктора с переводом их на стек <b>React + TypeScript</b> под единую дизайн-систему приложения.</li>
-                  <li>Устранение архитектурной проблемы с асинхронным обновлением описаний модулей в визуальном редакторе, обеспечив стабильную реактивную загрузку данных без перезагрузки страниц.</li>
-                  <li>Самостоятельное сквозное (End-to-End) ведение продуктовых фич: от сбора и анализа бизнес-требований до проектирования схем данных, написания Web API, верстки и релиза.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+        <section class="work wrap" id="projects" aria-labelledby="projects-title">
+          <div class="section-head"><h2 id="projects-title">Избранные проекты</h2><a class="text-link" href="https://github.com/D4cLoves?tab=repositories">Все на GitHub</a></div>
+          <article class="feature">
+            <a class="game-image" href="https://github.com/D4cLoves/Bito" aria-label="Исходный код Bito на GitHub"><img src="/src/assets/bito.webp" alt="Партия в Bito. На столе открытые карты, снизу рука игрока, справа чат" loading="lazy" width="1440" height="900"></a>
+            <div class="feature-copy"><p class="tech">Go / WebSocket / Vue 3</p><h3>Bito</h3><p>Онлайн-дурак на виртуальные фишки. Сервер проверяет ходы, следит за таймером и возвращает игрока за стол после обрыва связи.</p><a class="text-link" href="https://github.com/D4cLoves/Bito">Код и скриншоты</a></div>
+          </article>
+          <div class="project-row"><h3><a href="https://github.com/D4cLoves/SubServiceGO">SubServiceGO</a></h3><p>API для учёта подписок. Считает расходы пользователя за выбранный период.</p><span class="tech">Go / PostgreSQL</span></div>
+          <div class="project-row"><h3><a href="https://github.com/D4cLoves/Momentum">Momentum</a></h3><p>Трекер фокуса. Запускаешь сессию и видишь, куда ушло время.</p><span class="tech">ASP.NET Core / React</span></div>
+          <details class="archive"><summary>Подробнее о проектах на .NET</summary><div class="archive-items"><button class="project-card" data-project-id="momentum-tracker">Momentum</button><button class="project-card" data-project-id="sakura-chess">Sakura Chess</button><button class="project-card" data-project-id="medicare-system">MediCare System</button></div></details>
         </section>
 
-        <!-- TECH STACK -->
-        <section id="stack" class="stack section">
-          <div class="container">
-            <header class="section__header">
-              <span class="section__number mono">02</span>
-              <h2 class="section__title">Технический Стек</h2>
-            </header>
-
-            <div class="stack__grid">
-              <div class="stack__group">
-                <h3 class="stack__group-title mono">// Core Expert</h3>
-                <div class="stack__tags">
-                  <span class="tag tag--core">C# / .NET 8+</span>
-                  <span class="tag tag--core">ASP.NET Core</span>
-                  <span class="tag tag--core">PostgreSQL</span>
-                  <span class="tag tag--core">TypeScript</span>
-                  <span class="tag tag--core">React</span>
-                </div>
-              </div>
-              <div class="stack__group">
-                <h3 class="stack__group-title mono">// Ecosystem & Tools</h3>
-                <div class="stack__tags">
-                  <span class="tag tag--ecosystem">Docker Compose</span>
-                  <span class="tag tag--ecosystem">Redis</span>
-                  <span class="tag tag--ecosystem">Entity Framework</span>
-                  <span class="tag tag--ecosystem">Git / CI/CD</span>
-                  <span class="tag tag--ecosystem">Clean Architecture</span>
-                  <span class="tag tag--ecosystem">DDD</span>
-                  <span class="tag tag--ecosystem">REST API</span>
-                </div>
-              </div>
-            </div>
-          </div>
+        <section class="about" id="experience">
+          <div class="wrap about-grid"><div><h2>Обо мне</h2>
+            <p class="about-lead">Люблю момент, когда два человека открывают мой проект и могут сыграть за одним столом.</p>
+            <p>Поэтому в Bito мне было интересно всё, что происходит между ходами. Что увидит соперник, если игрок потеряет связь? Кто сделает ход, когда время выйдет? Именно такие задачи привели меня в бэкенд.</p>
+            <h3>Опыт в LookMy</h3><p>Работал fullstack-разработчиком над конструктором сайтов. Сделал поиск по содержимому страниц на PostgreSQL и разобрался, почему редактор показывал старые данные до перезагрузки.</p>
+          </div><aside id="approach" class="meme"><div class="ticket-head">Из жизни разработчика</div><p>«У меня локально всё работает»</p><details><summary>Ответ команды</summary><p>Отлично. Деплоим твой ноутбук.</p></details></aside></div>
         </section>
 
-        <!-- PET PROJECTS -->
-        <section id="projects" class="projects section">
-          <div class="container">
-            <header class="section__header">
-              <span class="section__number mono">03</span>
-              <h2 class="section__title">Пет-проекты</h2>
-            </header>
+        <section class="stack wrap" id="stack"><h2>Мой стек</h2><dl>
+          <div><dt>Бэкенд</dt><dd>Go, REST API, WebSocket</dd></div>
+          <div><dt>Данные</dt><dd>PostgreSQL, Redis</dd></div>
+          <div><dt>Инструменты</dt><dd>Docker Compose, Git, GitHub Actions</dd></div>
+          <div><dt>Fullstack-опыт</dt><dd>C#, ASP.NET Core, TypeScript, React, Vue 3</dd></div>
+          <div><dt>Сейчас изучаю</dt><dd>gRPC и потоковые ответы в Go</dd></div>
+        </dl></section>
 
-            <div class="projects__grid">
-              <!-- Project 1 -->
-              <article class="project-card" tabindex="0" role="button" aria-label="Открыть проект Momentum" data-project-id="momentum-tracker">
-                <div class="project-card__bg-number mono">01</div>
-                <div class="project-card__content">
-                  <h3 class="project-card__title">Momentum</h3>
-                  <p class="project-card__desc">SaaS-платформа для трекинга фокуса, сессий и персональной статистики с микросервисной архитектурой.</p>
-                  <div class="project-card__tags">
-                    <span class="tag tag--minimal">React 19</span>
-                    <span class="tag tag--minimal">ASP.NET Core</span>
-                    <span class="tag tag--minimal">Redis</span>
-                  </div>
-                  <div class="project-card__action mono">Смотреть детали -></div>
-                </div>
-              </article>
-
-              <!-- Project 2 -->
-              <article class="project-card" tabindex="0" role="button" aria-label="Открыть проект MediCare System" data-project-id="medicare-system">
-                <div class="project-card__bg-number mono">02</div>
-                <div class="project-card__content">
-                  <h3 class="project-card__title">MediCare System</h3>
-                  <p class="project-card__desc">Медицинская учетная система корпоративного уровня, демонстрирующая применение паттернов DDD.</p>
-                  <div class="project-card__tags">
-                    <span class="tag tag--minimal">EF Core</span>
-                    <span class="tag tag--minimal">React</span>
-                    <span class="tag tag--minimal">DDD</span>
-                  </div>
-                  <div class="project-card__action mono">Смотреть детали -></div>
-                </div>
-              </article>
-
-              <!-- Project 3 -->
-              <article class="project-card" tabindex="0" role="button" aria-label="Открыть проект Sakura Chess" data-project-id="sakura-chess">
-                <div class="project-card__bg-number mono">03</div>
-                <div class="project-card__content">
-                  <h3 class="project-card__title">Sakura Chess</h3>
-                  <p class="project-card__desc">Высокопроизводительное десктопное шахматное приложение со встроенной нейросетевой интеграцией ИИ.</p>
-                  <div class="project-card__tags">
-                    <span class="tag tag--minimal">C# / WPF</span>
-                    <span class="tag tag--minimal">Lc0 Engine</span>
-                    <span class="tag tag--minimal">.NET 8</span>
-                  </div>
-                  <div class="project-card__action mono">Смотреть детали -></div>
-                </div>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <!-- APPROACH -->
-        <section id="approach" class="approach section">
-          <div class="container">
-            <header class="section__header">
-              <span class="section__number mono">04</span>
-              <h2 class="section__title">Инженерный подход</h2>
-            </header>
-
-            <div class="approach__grid">
-              <div class="approach__card">
-                <div class="approach__icon mono">[]</div>
-                <h3 class="approach__title">End-to-End Delivery</h3>
-                <p class="approach__desc">Не просто пишу код, а доставляю фичу целиком. От проектирования схемы БД до реализации отзывчивого UI на клиенте.</p>
-              </div>
-              <div class="approach__card">
-                <div class="approach__icon mono">{}</div>
-                <h3 class="approach__title">Clean Architecture</h3>
-                <p class="approach__desc">Изолирую бизнес-правила от инфраструктуры. Код легко тестировать, поддерживать и масштабировать.</p>
-              </div>
-              <div class="approach__card">
-                <div class="approach__icon mono">()</div>
-                <h3 class="approach__title">Product Mindset</h3>
-                <p class="approach__desc">Всегда думаю о том, какую ценность несет фича для пользователя и бизнеса, а не просто закрываю тикеты.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact" class="contact section">
-          <div class="container contact__container">
-            <div class="contact__info">
-              <header class="section__header">
-                <span class="section__number mono">05</span>
-                <h2 class="section__title">Контакты</h2>
-              </header>
-              <p class="contact__desc">Открыт к обсуждению интересных задач и предложений. Свяжитесь со мной любым удобным способом.</p>
-              
-              <ul class="contact__links">
-                <li>
-                  <a href="https://t.me/D4cLoves" target="_blank" rel="noopener noreferrer" class="contact__link">
-                    <span class="mono contact__link-label">TG:</span> @D4cLoves
-                  </a>
-                </li>
-                <li>
-                  <a href="https://github.com/D4cLoves" target="_blank" rel="noopener noreferrer" class="contact__link">
-                    <span class="mono contact__link-label">GH:</span> github.com/D4cLoves
-                  </a>
-                </li>
-                <li>
-                  <a href="mailto:d4c_loves@mail.ru" class="contact__link">
-                    <span class="mono contact__link-label">EM:</span> d4c_loves@mail.ru
-                  </a>
-                </li>
-                <li>
-                  <a href="tel:+79490849588" class="contact__link">
-                    <span class="mono contact__link-label">PH:</span> +7 949 084-95-88
-                  </a>
-                </li>
-              </ul>
-            </div>
-
-            <div class="contact__form-wrapper">
+        <section class="contact" id="contact"><div class="wrap contact-inner"><div><h2>На связи</h2><p>Ищу команду, в которой смогу писать на Go. Если есть задача или вакансия, давайте обсудим.</p><a class="button" href="https://t.me/D4cLoves">Написать в Telegram</a></div>
+          <div class="contact-options"><a href="mailto:d4c_loves@mail.ru">d4c_loves@mail.ru</a><a href="https://github.com/D4cLoves">GitHub / D4cLoves</a><a href="tel:+79490849588">+7 949 084-95-88</a>
+            <details class="form-details"><summary>Написать с сайта</summary>
               <form id="contact-form" class="contact__form" action="/api/contact" method="POST" novalidate>
-                <div class="contact__field">
-                  <input type="text" id="name" name="name" class="contact__input" placeholder="Имя" required aria-required="true" />
-                  <span class="contact__error" aria-live="polite"></span>
-                </div>
-                <div class="contact__field">
-                  <input type="email" id="email" name="email" class="contact__input" placeholder="Email" required aria-required="true" />
-                  <span class="contact__error" aria-live="polite"></span>
-                </div>
-                <div class="contact__field">
-                  <textarea id="comment" name="comment" class="contact__input contact__textarea" placeholder="Расскажите о вашем проекте..." rows="4" required aria-required="true"></textarea>
-                  <span class="contact__error" aria-live="polite"></span>
-                </div>
-                <button type="submit" class="contact__submit-btn btn btn--primary">Отправить сообщение</button>
-              </form>
-              <div id="contact-status" class="contact__status" role="alert"></div>
-            </div>
-          </div>
-        </section>
+                <div class="contact__field"><label for="name">Имя</label><input id="name" name="name" autocomplete="name" maxlength="100" required aria-describedby="name-error"><span id="name-error" class="contact__error" aria-live="polite"></span></div>
+                <div class="contact__field"><label for="email">Электронная почта</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><span id="email-error" class="contact__error" aria-live="polite"></span></div>
+                <div class="contact__field"><label for="comment">Сообщение</label><textarea id="comment" name="comment" rows="3" maxlength="1000" aria-describedby="comment-error"></textarea><span id="comment-error" class="contact__error" aria-live="polite"></span></div>
+                <button type="submit" class="contact__submit-btn button">Отправить сообщение</button>
+              </form><div id="contact-status" role="status"></div>
+            </details></div>
+        </div></section>
       </main>
+      <footer class="wrap foot"><span>Владислав Трубников</span><a class="text-link" href="#hero">В начало</a></footer>
     </div>
-
-    <!-- MODAL CONTAINER -->
-    <div id="portfolio-modal" class="portfolio-modal" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1">
+    <div id="portfolio-modal" class="portfolio-modal" role="dialog" aria-label="Описание проекта" aria-modal="true" aria-hidden="true" tabindex="-1">
       <div class="portfolio-modal__backdrop" aria-hidden="true"></div>
       <div class="portfolio-modal__container">
         <button class="portfolio-modal__close-btn" aria-label="Закрыть окно">
@@ -287,7 +84,6 @@
         </div>
       </div>
     </div>
-
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

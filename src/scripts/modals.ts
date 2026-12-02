@@ -47,7 +47,7 @@ const projectsData: Record<string, IProjectCase> = {
     badge: "Личный проект",
     shortDescription: "SaaS-платформа для трекинга фокуса, сессий и персональной статистики с микросервисной архитектурой и JWT-авторизацией.",
     stack: ["React 19", "TypeScript", "Tailwind CSS", "ASP.NET Core", "PostgreSQL", "Redis", "Docker Compose", "JWT"],
-    githubUrl: "https://github.com/D4cLoves",
+    githubUrl: "https://github.com/D4cLoves/Momentum",
     metrics: [
       "Архитектура полностью разделена по стандарту Clean Architecture.",
       "Обеспечена высокая отказоустойчивость сессий за счет кэширования токенов в Redis.",
@@ -154,7 +154,7 @@ export function initModals() {
     if (data.githubUrl || data.liveUrl) {
       contentHtml += `
         <div style="margin-top: 2rem; display: flex; gap: 1rem;">
-          ${data.githubUrl ? `<a href="${data.githubUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--primary">GitHub Repository</a>` : ''}
+          ${data.githubUrl ? `<a href="${data.githubUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Исходный код на GitHub</a>` : ''}
           ${data.liveUrl ? `<a href="${data.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Live Demo</a>` : ''}
         </div>
       `;
