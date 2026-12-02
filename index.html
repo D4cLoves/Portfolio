@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f7f5ef">
+    <meta name="theme-color" content="#30271f">
     <title>Владислав Трубников | Go-разработчик</title>
     <meta name="description" content="Четыре года в коде. Пишу серверы на Go. Избранные проекты, опыт в LookMy и контакты Владислава Трубникова.">
     <link rel="icon" href="/mark.svg" type="image/svg+xml">
@@ -12,23 +12,53 @@
   <body>
     <a class="skip" href="#content">К содержанию</a>
     <div id="app-content">
-      <header class="mast wrap">
-        <a class="brand" href="#hero" aria-label="D4cLoves, в начало"><i aria-hidden="true">вт</i>D4cLoves</a>
-        <nav aria-label="Навигация"><a href="#projects">Проекты</a><a href="#experience">Обо мне</a><a href="#stack">Стек</a><a href="#contact">Контакты</a></nav>
-      </header>
+      <div class="desk-header"><header class="mast wrap">
+        <a class="brand" href="#hero" aria-label="Тетрадь Влада, в начало"><i aria-hidden="true"></i>Тетрадь Влада</a>
+        <nav aria-label="Разделы тетради"><a href="#stack">Стек</a><a href="#experience">Опыт</a><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#contact">Связь</a></nav>
+      </header></div>
       <main id="content">
-        <section class="hero wrap" id="hero" aria-labelledby="name-title">
+        <div class="desk"><section class="hero wrap" id="hero" aria-labelledby="name-title">
           <div class="intro">
-            <h1 id="name-title">Владислав<br>Трубников</h1>
+            <h1 id="name-title"><span>Владислав</span><br> <span>Трубников</span></h1>
             <p><span class="role">Go-разработчик</span>
             <span class="lead">Привет! Я Влад, четыре года пишу код. Сейчас так увлёкся Go, что даже для партии в дурака написал свой сервер.</span></p>
-            <div class="actions"><a class="button" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a><a class="text-link" href="https://t.me/D4cLoves">Написать в Telegram</a></div>
+            <div class="actions"><a class="button" href="#stack">Мой стек <span aria-hidden="true">↓</span></a><a class="text-link" href="https://t.me/D4cLoves">Написать в Telegram</a></div>
           </div>
-          <div class="portrait">
+          <div class="portrait"><img class="desk-scene" src="/src/assets/evening-desk.webp" width="1400" height="1120" alt="" fetchpriority="high">
             <div class="photo-mount"><figure class="photo-print">
               <img class="portrait-img" src="/src/assets/portrait.webp" alt="Владислав Трубников" width="640" height="800" fetchpriority="high">
               <figcaption class="photo-caption"><span>@D4cLoves</span></figcaption>
             </figure></div>
+          </div>
+        </section></div>
+
+        <section class="stack wrap notebook-section" id="stack" aria-labelledby="stack-title">
+          <h2 id="stack-title">Чем я пользуюсь</h2>
+          <div class="stack-layout">
+            <dl class="tools-list">
+              <div><dt>Go</dt><dd>Пишу серверы и REST API. Для запросов в сервисе подписок использую chi, а ходы игроков передаю по WebSocket.</dd></div>
+              <div><dt>PostgreSQL и Redis</dt><dd>В PostgreSQL храню данные и делаю поиск по тексту. В Redis держу временные данные, например коды подтверждения и сессии.</dd></div>
+              <div><dt>TypeScript, React и Vue</dt><dd>На React переделывал интерфейс редактора в LookMy. На Vue 3 собрал клиент для карточной игры.</dd></div>
+              <div><dt>C# и .NET</dt><dd>Писал API на ASP.NET Core, а на WPF сделал шахматы для Windows.</dd></div>
+              <div><dt>Git и Docker Compose</dt><dd>Поднимаю приложение и базу одной командой. В GitHub Actions запускаю тесты при изменениях в коде.</dd></div>
+            </dl>
+            <aside class="code-note"><h3>На полях</h3><p>Три маршрута из моего API подписок.</p>
+              <pre><code>r.Post(<b>"/"</b>, subDelivery.Create)
+r.Get(<b>"/"</b>, subDelivery.List)
+r.Get(<b>"/total-cost"</b>,
+    subDelivery.GetTotalCost)</code></pre>
+              <a class="text-link" href="https://github.com/D4cLoves/SubServiceGO/blob/de4ec4b60b442bc9f71b9d4ce2a89f78b290bb19/internal/delivery/http/handler.go">Открыть handler.go</a>
+              <p class="study-note">Сейчас изучаю gRPC. Разбираюсь, как клиент получает несколько ответов на один запрос.</p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="experience wrap notebook-section" id="experience">
+          <div><h2>Где я работал</h2><p class="employer">LookMy</p><p>Fullstack-разработчик, 2024–2025</p></div>
+          <div class="experience-notes"><p>В LookMy я работал над конструктором сайтов. Пользователи собирали страницы в редакторе, а я делал для него и серверную часть, и интерфейс.</p>
+            <ul><li>Сделал поиск по заголовкам и тексту страниц на PostgreSQL.</li>
+              <li>Переписывал старые компоненты редактора на React и TypeScript, чтобы они выглядели и работали одинаково.</li>
+              <li>Исправил обновление описаний. Раньше, чтобы увидеть свою правку, приходилось жать F5.</li></ul>
           </div>
         </section>
 
@@ -36,34 +66,25 @@
           <div class="section-head"><h2 id="projects-title">Избранные проекты</h2><a class="text-link" href="https://github.com/D4cLoves?tab=repositories">Все на GitHub</a></div>
           <article class="feature">
             <a class="game-image" href="https://github.com/D4cLoves/Bito" aria-label="Исходный код Bito на GitHub"><img src="/src/assets/bito.webp" alt="Партия в Bito. На столе открытые карты, снизу рука игрока, справа чат" loading="lazy" width="1440" height="900"></a>
-            <div class="feature-copy"><p class="tech">Go / WebSocket / Vue 3</p><h3>Bito</h3><p>В дурака все умеют, пока не приходится объяснять правила компьютеру. В Bito сервер решает, кто берёт карты, чей теперь ход и как вернуть тебе твою руку, если посреди партии пропал интернет.</p><a class="text-link" href="https://github.com/D4cLoves/Bito">Код и скриншоты</a></div>
+            <div class="feature-copy"><p class="tech">Go / WebSocket / Vue 3</p><h3>Bito</h3><p>Онлайн-дурак на виртуальные фишки. Сервер проверяет ходы и возвращает игроку его карты, если связь оборвалась посреди партии.</p><a class="text-link" href="https://github.com/D4cLoves/Bito">Код и скриншоты</a></div>
           </article>
           <div class="project-row"><h3><a href="https://github.com/D4cLoves/SubServiceGO">SubServiceGO</a></h3><p>Сколько за полгода ушло на подписки? Добавляешь их через API, выбираешь месяцы и получаешь сумму.</p><span class="tech">Go / PostgreSQL</span></div>
           <div class="project-row"><h3><a href="https://github.com/D4cLoves/Momentum">Momentum</a></h3><p>Трекер фокуса. Запускаешь сессию и видишь, куда ушло время.</p><span class="tech">ASP.NET Core / React</span></div>
           <details class="archive"><summary>Подробнее о проектах на .NET</summary><div class="archive-items"><button class="project-card" data-project-id="momentum-tracker">Momentum</button><button class="project-card" data-project-id="sakura-chess">Sakura Chess</button><button class="project-card" data-project-id="medicare-system">MediCare System</button></div></details>
         </section>
 
-        <section class="about" id="experience">
-          <div class="wrap about-grid"><div><h2>Обо мне</h2>
-            <p class="about-lead">Хочу как-нибудь вечером зайти в Bito и увидеть, что там уже играют без меня.</p>
-            <p>Пока разбираюсь с gRPC. Со стримами у меня наконец щёлкнуло, когда я представил бота в игровом лобби. Он один раз подключился, а сервер сам сообщает ему, когда кто-то открывает новый стол. Теперь хочу попробовать это в игре.</p>
-            <h3>Что делал в LookMy</h3><p>Работал над конструктором сайтов. Сделал поиск по тексту страниц на PostgreSQL. А ещё починил редактор, в котором приходилось жать F5, чтобы увидеть собственную правку.</p>
+        <section class="about" id="about"><div class="wrap about-grid"><div>
+          <h2>Немного обо мне</h2>
+          <p class="about-lead">С 14 лет пишу код по вечерам. Мечтаю однажды собрать вещи и уехать жить в Азию.</p>
+          <p>Из кофе больше всего люблю флэт уайт. Ещё люблю страшилки, хожу в зал и на ММА. В жиме добрался до 85 кг. А пока коплю на машину.</p>
           </div>
           <figure id="approach" class="meme">
             <img src="/src/assets/gopher-channel.webp" width="960" height="640" loading="lazy" decoding="async" alt="Два гофера приложили к ушам банки, соединённые ниткой. Каждый ждёт, когда заговорит другой.">
             <figcaption>«Может, ты первый?»<small>Когда в обеих горутинах стоит <code>&lt;-ch</code></small></figcaption>
-          </figure></div>
-        </section>
+          </figure>
+        </div></section>
 
-        <section class="stack wrap" id="stack"><h2>Мой стек</h2><dl>
-          <div><dt>Бэкенд</dt><dd>Go, REST API, WebSocket</dd></div>
-          <div><dt>Данные</dt><dd>PostgreSQL, Redis</dd></div>
-          <div><dt>Инструменты</dt><dd>Docker Compose, Git, GitHub Actions</dd></div>
-          <div><dt>Fullstack-опыт</dt><dd>C#, ASP.NET Core, TypeScript, React, Vue 3</dd></div>
-          <div><dt>Сейчас изучаю</dt><dd>gRPC и потоковые ответы в Go</dd></div>
-        </dl></section>
-
-        <section class="contact" id="contact"><div class="wrap contact-inner"><div><h2>Познакомимся?</h2><p>Мне хочется писать на Go в команде, где можно спросить «а почему мы сделали именно так?» и вместе покопаться в коде. Если у вас так, буду рад познакомиться.</p><a class="button" href="https://t.me/D4cLoves">Написать в Telegram</a></div>
+        <section class="contact" id="contact"><div class="wrap contact-inner"><div><h2>Познакомимся?</h2><p>Ищу работу в команде, где пишут на Go. Если у вас есть место или просто хочется обсудить код, пишите в Telegram.</p><a class="button" href="https://t.me/D4cLoves">Написать в Telegram</a></div>
           <div class="contact-options"><a href="mailto:d4c_loves@mail.ru">d4c_loves@mail.ru</a><a href="https://github.com/D4cLoves">GitHub / D4cLoves</a><a href="tel:+79490849588">+7 949 084-95-88</a>
             <details class="form-details"><summary>Написать с сайта</summary>
               <form id="contact-form" class="contact__form" action="/api/contact" method="POST" novalidate>
