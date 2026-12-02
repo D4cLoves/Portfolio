@@ -21,7 +21,7 @@
           <div class="intro">
             <h1 id="name-title">Владислав<br>Трубников</h1>
             <p><span class="role">Go-разработчик</span>
-            <span class="lead">Четыре года в коде. Пишу серверы для вещей, которыми сам хочу пользоваться.</span></p>
+            <span class="lead">Привет! Я Влад, четыре года пишу код. Сейчас так увлёкся Go, что даже для партии в дурака написал свой сервер.</span></p>
             <div class="actions"><a class="button" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a><a class="text-link" href="https://t.me/D4cLoves">Написать в Telegram</a></div>
           </div>
           <div class="portrait">
@@ -36,19 +36,23 @@
           <div class="section-head"><h2 id="projects-title">Избранные проекты</h2><a class="text-link" href="https://github.com/D4cLoves?tab=repositories">Все на GitHub</a></div>
           <article class="feature">
             <a class="game-image" href="https://github.com/D4cLoves/Bito" aria-label="Исходный код Bito на GitHub"><img src="/src/assets/bito.webp" alt="Партия в Bito. На столе открытые карты, снизу рука игрока, справа чат" loading="lazy" width="1440" height="900"></a>
-            <div class="feature-copy"><p class="tech">Go / WebSocket / Vue 3</p><h3>Bito</h3><p>Онлайн-дурак на виртуальные фишки. Сервер проверяет ходы, следит за таймером и возвращает игрока за стол после обрыва связи.</p><a class="text-link" href="https://github.com/D4cLoves/Bito">Код и скриншоты</a></div>
+            <div class="feature-copy"><p class="tech">Go / WebSocket / Vue 3</p><h3>Bito</h3><p>В дурака все умеют, пока не приходится объяснять правила компьютеру. В Bito сервер решает, кто берёт карты, чей теперь ход и как вернуть тебе твою руку, если посреди партии пропал интернет.</p><a class="text-link" href="https://github.com/D4cLoves/Bito">Код и скриншоты</a></div>
           </article>
-          <div class="project-row"><h3><a href="https://github.com/D4cLoves/SubServiceGO">SubServiceGO</a></h3><p>API для учёта подписок. Считает расходы пользователя за выбранный период.</p><span class="tech">Go / PostgreSQL</span></div>
+          <div class="project-row"><h3><a href="https://github.com/D4cLoves/SubServiceGO">SubServiceGO</a></h3><p>Сколько за полгода ушло на подписки? Добавляешь их через API, выбираешь месяцы и получаешь сумму.</p><span class="tech">Go / PostgreSQL</span></div>
           <div class="project-row"><h3><a href="https://github.com/D4cLoves/Momentum">Momentum</a></h3><p>Трекер фокуса. Запускаешь сессию и видишь, куда ушло время.</p><span class="tech">ASP.NET Core / React</span></div>
           <details class="archive"><summary>Подробнее о проектах на .NET</summary><div class="archive-items"><button class="project-card" data-project-id="momentum-tracker">Momentum</button><button class="project-card" data-project-id="sakura-chess">Sakura Chess</button><button class="project-card" data-project-id="medicare-system">MediCare System</button></div></details>
         </section>
 
         <section class="about" id="experience">
           <div class="wrap about-grid"><div><h2>Обо мне</h2>
-            <p class="about-lead">Люблю момент, когда два человека открывают мой проект и могут сыграть за одним столом.</p>
-            <p>Поэтому в Bito мне было интересно всё, что происходит между ходами. Что увидит соперник, если игрок потеряет связь? Кто сделает ход, когда время выйдет? Именно такие задачи привели меня в бэкенд.</p>
-            <h3>Опыт в LookMy</h3><p>Работал fullstack-разработчиком над конструктором сайтов. Сделал поиск по содержимому страниц на PostgreSQL и разобрался, почему редактор показывал старые данные до перезагрузки.</p>
-          </div><aside id="approach" class="meme"><div class="ticket-head">Из жизни разработчика</div><p>«У меня локально всё работает»</p><details><summary>Ответ команды</summary><p>Отлично. Деплоим твой ноутбук.</p></details></aside></div>
+            <p class="about-lead">Хочу как-нибудь вечером зайти в Bito и увидеть, что там уже играют без меня.</p>
+            <p>Пока разбираюсь с gRPC. Со стримами у меня наконец щёлкнуло, когда я представил бота в игровом лобби. Он один раз подключился, а сервер сам сообщает ему, когда кто-то открывает новый стол. Теперь хочу попробовать это в игре.</p>
+            <h3>Что делал в LookMy</h3><p>Работал над конструктором сайтов. Сделал поиск по тексту страниц на PostgreSQL. А ещё починил редактор, в котором приходилось жать F5, чтобы увидеть собственную правку.</p>
+          </div>
+          <figure id="approach" class="meme">
+            <img src="/src/assets/gopher-channel.webp" width="960" height="640" loading="lazy" decoding="async" alt="Два гофера приложили к ушам банки, соединённые ниткой. Каждый ждёт, когда заговорит другой.">
+            <figcaption>«Может, ты первый?»<small>Когда в обеих горутинах стоит <code>&lt;-ch</code></small></figcaption>
+          </figure></div>
         </section>
 
         <section class="stack wrap" id="stack"><h2>Мой стек</h2><dl>
@@ -59,7 +63,7 @@
           <div><dt>Сейчас изучаю</dt><dd>gRPC и потоковые ответы в Go</dd></div>
         </dl></section>
 
-        <section class="contact" id="contact"><div class="wrap contact-inner"><div><h2>На связи</h2><p>Ищу команду, в которой смогу писать на Go. Если есть задача или вакансия, давайте обсудим.</p><a class="button" href="https://t.me/D4cLoves">Написать в Telegram</a></div>
+        <section class="contact" id="contact"><div class="wrap contact-inner"><div><h2>Познакомимся?</h2><p>Мне хочется писать на Go в команде, где можно спросить «а почему мы сделали именно так?» и вместе покопаться в коде. Если у вас так, буду рад познакомиться.</p><a class="button" href="https://t.me/D4cLoves">Написать в Telegram</a></div>
           <div class="contact-options"><a href="mailto:d4c_loves@mail.ru">d4c_loves@mail.ru</a><a href="https://github.com/D4cLoves">GitHub / D4cLoves</a><a href="tel:+79490849588">+7 949 084-95-88</a>
             <details class="form-details"><summary>Написать с сайта</summary>
               <form id="contact-form" class="contact__form" action="/api/contact" method="POST" novalidate>
